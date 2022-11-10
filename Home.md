@@ -1,0 +1,1 @@
+## This plugin for SAMP is used to automatically separate strings longer than 144 characters
