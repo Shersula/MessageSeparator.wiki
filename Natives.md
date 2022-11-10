@@ -1,4 +1,19 @@
+**Divides a string by breaking words**
 * **SendClientMessageSeparate**`(playerid, color, const message[], mode = 0, MaxLen = 144)`
 > playerid, color, const message[] - **They do the same functions as in SendClientMessage**
-mode - **It has 2 modes, 0 is a normal line-breaking mode, 1 is a mode in which 3 dots are added to messages (text.../...text.../...text)**
+> 
+> mode - **It has 2 modes, 0 is a normal line-breaking mode, 1 is a mode in which 3 dots are added to messages (text.../...text.../...text)**
+> 
 > MaxLen - **The maximum length of the message at which the lines are split. Can't be more than 144 and less than 4 characters**
+
+***
+
+**Divides the string only in places where there is a separator character (may tear the string if the character is not found)**
+* **SendClientMessageSeparateEx**`(playerid, color, const message[], mode = 0, MaxLen = 144, separator = ' ')`
+> playerid, color, const message[] - **They do the same functions as in SendClientMessage**
+> 
+> mode - **It has 2 modes, 0 is a normal line-breaking mode, 1 is a mode in which 3 dots are added to messages (text.../...text.../...text)**
+> 
+> MaxLen - **The maximum length of the message at which the lines are split. Can't be more than 144 and less than 4 characters**
+> 
+> separator - **Separator character**
