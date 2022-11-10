@@ -8,7 +8,7 @@
 
 ***
 
-**Divides the string only in places where there is a separator character (may tear the string if the character is not found)**
+**Divides the string only in places where there is a separator character (can break words according to the mode if the symbol for separation is not found)**
 * **SendClientMessageSeparateEx**`(playerid, color, const message[], mode = 0, MaxLen = 144, separator = ' ')`
 > playerid, color, const message[] - **They do the same functions as in SendClientMessage**
 > 
