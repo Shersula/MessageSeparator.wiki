@@ -7,4 +7,4 @@
 
 * SEPARATE_METHOD_CHAR_MOD_0 - **A separator that divides strings by character (a space according to the standard), if it does not find a separator character, the SEPARATE_METHOD_AS_IS method will be applied, it also does not tear HEX colors and does color transfer**
 
-* SEPARATE_METHOD_CHAR_MOD_1 - **A separator that divides strings by character (space according to the standard), if it does not find a separator character, the SEPARATE_METHOD_GAP method will be applied, it also does not tear HEX colors and does color transfer, this define is set according to the standard, if any of the above were not used**
+* SEPARATE_METHOD_CHAR_MOD_1 - **A separator that divides strings by character (space according to the standard), if it does not find a separator character, the SEPARATE_METHOD_GAP method will be applied, it also does not tear HEX colors and does color transfer, if no define is used, SEPARATE_METHOD_CHAR_MODE_1 is set by default**
